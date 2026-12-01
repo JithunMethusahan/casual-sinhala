@@ -1,68 +1,98 @@
-# casual-sinhala 
+# casual-sinhala
 
-**Translate English into casual, spoken Sinhala.**
+**Sinhala skills for any AI chatbot or agent.**
 
-Most translators give you stiff, textbook Sinhala that nobody actually uses online. `casual-sinhala` is a Claude skill that translates English social media posts into the Sinhala people really speak, written in Sinhala script with English tech terms mixed in the way Sri Lankans talk on Facebook, LinkedIn and Instagram.
+AI often writes Sinhala that is stiff, wrong, or sounds like a textbook. This pack gives a chatbot the instructions it needs to write the Sinhala people really use: casual posts, formal letters, corrected text, English translations, and Singlish converted to Sinhala script.
 
-The output is plain text, ready to copy and paste straight into your post.
+It is free and open source. You install it once, then write what you want in plain English, Sinhala or Singlish.
+
+> **Status: v0.1, early.** Written by one author and not yet reviewed by a panel of native speakers. Corrections are the most useful thing you can send. See [Help make it better](#help-make-it-better).
 
 ## Before and after
 
 **English**
 
-> Google Translate gives me Sinhala I'd never actually say. 😅 Every time I translate a post into Sinhala, it comes out like a textbook. Nobody talks like that on Facebook or LinkedIn. So I built something to fix  it.
+> Google Translate gives me Sinhala I'd never actually say. 😅
+>
+> Every time I translate a post into Sinhala, it comes out like a textbook. Nobody talks like that on Facebook or LinkedIn. So I built something to fix it.
 
-**A typical translator (Google Translate)**
+**Google Translate**
 
 > Google Translate හරහා ලැබෙන සිංහල පරිවර්තන, ඇත්ත ජීවිතයේදී මම කිසිවිටෙකත් භාවිතා නොකරන ආකාරයේ ඒවා වෙනවා. 😅
-  මම යම් සටහනක් (post එකක්) සිංහලට පරිවර්තනය කරන සෑම අවස්ථාවකම, එය හරියට පෙළපොතක ලියා ඇති දෙයක් වගෙයි දිස්වෙන්නේ. Facebook හෝ LinkedIn වැනි වේදිකාවල කිසිවෙක් එලෙස කතා කරන්නේ නැහැ. ඒ     නිසා, මේ ගැටලුව විසඳන්න මම මෙවලමක් නිර්මාණය කළා.
+>
+> මම යම් සටහනක් (post එකක්) සිංහලට පරිවර්තනය කරන සෑම අවස්ථාවකම, එය හරියට පෙළපොතක ලියා ඇති දෙයක් වගෙයි දිස්වෙන්නේ. Facebook හෝ LinkedIn වැනි වේදිකාවල කිසිවෙක් එලෙස කතා කරන්නේ නැහැ. ඒ නිසා, මේ ගැටලුව විසඳන්න මම මෙවලමක් නිර්මාණය කළා.
 
-**casual-sinhala (casual)**
+**casual-sinhala**
 
-> Google Translate දෙන Sinhala මම කවදාවත් කියන්නේ නැති ඒවා. 😅 මම ඕනම Post එකක් Sinhala වලට translate කරද්දි, ඒක එන්නේ පාඩම් පොතක් වගේ. Facebook එකේ හරි LinkedIn එකේ හරි කවුරුවත් ඔහොම කතා  කරන්නේ නැහැනේ. ඉතින් ඒක හදන්න මම මොකක් හරි හැදුවා. 
+> Google Translate දෙන සිංහල මම කවදාවත් කියන්නේ නැති ඒවා. 😅
+>
+> මම ඕනම post එකක් සිංහලට translate කරද්දි, ඒක එන්නේ පාඩම් පොතක් වගේ. Facebook එකේ හරි LinkedIn එකේ හරි කවුරුවත් ඔහොම කතා කරන්නේ නැහැනේ. ඉතින් ඒකට විසඳුමක් විදිහට මම මොකක් හරි හැදුවා.
 
-## What it does
+![Google Translate compared with casual-sinhala](docs/dif.webp)
 
-- Writes in spoken Sinhala (-නවා, -වුණා, ඉතින්, ඒත්) instead of literary Sinhala
-- Keeps tech and brand terms in English with Sinhala endings: `Project එකකට`, `Email එකෙන්`, `Sign up වෙන්න`
-- Adds the English in brackets for key ideas, like `ආරක්ෂාව (safety)`
-- Keeps your emojis in place and hashtags in English
-- Cleans up junk in pasted text, like broken emoji codes
-- Returns only the translation, with no extra commentary
+## What it can do
 
-## How to use it
+| Mode | You say | You get |
+|---|---|---|
+| **Casual** | `translate to sinhala:` + an English post | Spoken-style Sinhala for Facebook, LinkedIn, Instagram, WhatsApp |
+| **Formal letters** | `principal ta leave letter ekak, putha 3 dawas asaneepa` | A full Sinhala letter with sender, date, recipient, subject, body and sign-off |
+| **Proofread** | `fix this:` or `make this formal:` + Sinhala text | Corrected text, or the same text in a different register |
+| **Sinhala to English** | `translate to english:` or `what does this say?` | Natural English, plus a check on whether the Sinhala sounds natural |
+| **Singlish to Sinhala** (beta) | `convert to sinhala: mama heta school yanawa` | The same sentence in Sinhala script |
 
-1. Download [`SKILL.md`](./SKILL.md) from this repo.
-2. Add it as a skill in Claude.
-3. Paste an English post and say something like:
-   - `translate to sinhala`
-   - or just paste the post and ask for the Sinhala version
+Letters cover school, complaints to authorities and utilities, job letters, and requests to government offices.
 
-## What it's not for
+## Install
 
-- Sinhala → English (not built yet)
-- Formal or literary Sinhala, such as official letters and documents
+Pick your chatbot. Each guide is short.
+
+| Where you use AI | Guide |
+|---|---|
+| Claude (app or Claude Code) | [docs/claude.md](docs/claude.md) |
+| ChatGPT | [docs/chatgpt.md](docs/chatgpt.md) |
+| Gemini | [docs/gemini.md](docs/gemini.md) |
+| Any other chatbot, API or agent | [docs/any-agent.md](docs/any-agent.md) |
+
+## What is in the repo
+
+```
+core/        the instructions, the single source of truth (edit these)
+dist/        generated versions for each platform (do not edit by hand)
+docs/        install guides
+tests/       20 test prompts and a scoring sheet
+scripts/     build.py, which regenerates dist/ from core/
+```
+
+To rebuild after editing `core/`:
+
+```bash
+python3 scripts/build.py
+```
+
+## Limits (please read)
+
+- **It improves style, not knowledge.** These instructions fix register, format and common mistakes. They cannot give a model Sinhala vocabulary or grammar it does not have, so mistakes will still happen. Always read the result before you send it.
+- **Results differ by chatbot.** A stronger model follows the instructions better. Test on yours with [tests/](tests/).
+- **Singlish conversion is the weakest mode.** Romanized Sinhala has no standard spelling, so expect errors. It is marked beta.
+- **Not for legal documents.** Contracts, affidavits and deeds need a lawyer or notary to check them.
+- **Privacy.** This repo collects nothing. Everything runs inside the chatbot you already use. Do not paste personal details you would not normally share with that chatbot.
 
 ## Help make it better
 
-Casual Sinhala is hard to find online, and this skill gets better with real examples.
+Casual Sinhala is hard to find online, and this pack gets better with real examples. If an output sounds wrong or stiff, [open a correction](https://github.com/JithunMethusahan/casual-sinhala/issues/new?template=correction.md) and tell us:
 
-If a translation sounds wrong or stiff, open an issue with:
-
-1. The English text
-2. What the skill gave you
+1. What you asked
+2. What it gave you
 3. How you would actually say it
 
-Corrections from native speakers are the most useful contribution.
+Corrections from native speakers are the most valuable contribution. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to change the instructions.
 
-## Ideas for later
+## Roadmap
 
-- Sinhala → English
-- Formal Sinhala for letters
-- Singlish → Sinhala converter
-- A caption writer that writes directly in casual Sinhala
-- A community dataset of reviewed casual Sinhala translations
-- A Telegram or WhatsApp bot
+- Native-speaker review and published test results
+- More letter types
+- A community set of reviewed corrections
+- A chat bot for people who do not want to install anything
 
 ## License
 
